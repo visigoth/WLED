@@ -7,6 +7,7 @@
 class NetworkDebugPrinter {
 private:
     WiFiUDP debugUdp;
+    IPAddress debugPrintHostIP;
 public:
     void print(const char *s);
     void print(const __FlashStringHelper* s);
